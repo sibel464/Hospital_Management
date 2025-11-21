@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  patient: one
+  doctor: one
+  date: 2025-11-21
+  time: MyString
+  notes: MyText
+
+two:
+  patient: two
+  doctor: two
+  date: 2025-11-21
+  time: MyString
+  notes: MyText
